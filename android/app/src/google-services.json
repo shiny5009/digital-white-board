@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "265669983055",
+    "project_id": "drawing-df8ec",
+    "storage_bucket": "drawing-df8ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265669983055:android:9f8741f4437909b82c233a",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVEoJYtFmn45IbZN2xQCM2_8NM4MhQdl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
